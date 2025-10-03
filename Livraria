@@ -103,7 +103,7 @@ def livro_aleatorio():
 
 #  INTERFACE 
 root = tk.Tk()
-root.title("📚 Catálogo de Livros")
+root.title(" Catálogo de Livros")
 
 # Campos de entrada
 tk.Label(root, text="Título:").grid(row=0, column=0, sticky="w")
